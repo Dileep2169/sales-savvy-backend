@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>varianle declaration</title>
+</head>
+<body>
+    <h1>variable declaration</h1>
+    <p>while declare a variables in javascript we use either var,let,const</p>
+    <ul>
+        <li> the variables declare with var keyword inside the block can be accessed outside as well</li>
+        <li>in short var declare varible does not any block scope</li>
+    </ul>
+    <script>
+        var a= 10;
+        console.log(a,  typeof a);
+        {
+            console.log("accessing inside a block ", a);    //allowed
+            var b=20;
+            console.log(b);
+        }
+        console.log("accessing outside of the block:" , b); //allowed
+    </script>
+</body>
+</html>

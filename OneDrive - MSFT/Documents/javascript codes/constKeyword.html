@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Const key word</title>
+</head>
+<body>
+    <h1>const keyword </h1>
+    <p>declare the variables in block scope and constant value : cannot be reassign</p>
+    <script>
+        {
+            const a =10;
+            console.log("access inside the block:",a ); //allowed
+
+            a= 200;
+            console.log("reassign the value:",a); // not allowed
+        }
+
+        console.log("outside the block:",a); // not allowed
+    </script>
+</body>
+</html>

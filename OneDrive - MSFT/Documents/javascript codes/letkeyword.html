@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>LetKeyword</title>
+</head>
+<body>
+    <h1>Let keyword is a block scope</h1>
+
+    <script>
+        {
+            let x = 200;
+            console.log("access Inside the block:", x); //allowed
+            x=500;
+            console.log("after reassign the x:", x); //allowed
+        }
+        console.log("outside the block:", x); //not allowed
+    </script>
+</body>
+</html>
